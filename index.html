@@ -33,7 +33,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" as="image" href="images/hero-guincho-manaus-mobile.webp" media="(max-width: 767px)" fetchpriority="high">
-<link rel="preload" as="image" href="images/hero-guincho-manaus-800.webp" imagesrcset="images/hero-guincho-manaus-800.webp 800w, images/hero-guincho-manaus.webp 1280w" imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/hero-guincho-manaus-960.webp" imagesrcset="images/hero-guincho-manaus-960.webp 960w, images/hero-guincho-manaus.webp 1600w" imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
 
 <!-- Dados estruturados -->
 <script type="application/ld+json">
@@ -159,8 +159,8 @@ p{margin:0 0 1em}
 /* Hero */
 .hero{position:relative;color:#fff;background:var(--grafite);overflow:hidden;isolation:isolate}
 .hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,15,17,.9) 0%,rgba(14,15,17,.72) 60%,rgba(14,15,17,.88) 100%)}
-@media (min-width:768px){.hero::after{background:linear-gradient(90deg,rgba(14,15,17,.94) 0%,rgba(14,15,17,.8) 50%,rgba(14,15,17,.35) 100%)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,15,17,.82) 0%,rgba(14,15,17,.55) 55%,rgba(14,15,17,.82) 100%)}
+@media (min-width:768px){.hero::after{background:linear-gradient(90deg,rgba(14,15,17,.9) 0%,rgba(14,15,17,.68) 45%,rgba(14,15,17,.12) 100%)}}
 .hero__in{padding:56px 16px 64px}
 .hero__badge{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--vermelho);padding:6px 12px;border-radius:999px;margin-bottom:18px}
 .hero__badge i{width:9px;height:9px;border-radius:50%;background:#fff;animation:pulsar 1.4s infinite}
@@ -309,10 +309,10 @@ p{margin:0 0 1em}
 
 <!-- 2. HERO -->
 <section class="hero" id="topo">
-  <!-- FOTO REAL: images/hero-guincho-manaus.webp (1280x720) e images/hero-guincho-manaus-800.webp (800x450) -->
+  <!-- FOTO REAL: images/hero-guincho-manaus.webp (1600x900), images/hero-guincho-manaus-960.webp (960x540) e images/hero-guincho-manaus-mobile.webp (960x1080) -->
   <picture>
-    <source media="(max-width: 767px)" srcset="images/hero-guincho-manaus-mobile.webp" width="600" height="675">
-    <img class="hero__img" src="images/hero-guincho-manaus-800.webp" srcset="images/hero-guincho-manaus-800.webp 800w, images/hero-guincho-manaus.webp 1280w" sizes="100vw" width="1280" height="720" alt="Caminhão guincho plataforma da WR Guincho atendendo à noite em Manaus" fetchpriority="high" decoding="async">
+    <source media="(max-width: 767px)" srcset="images/hero-guincho-manaus-mobile.webp" width="960" height="1080">
+    <img class="hero__img" src="images/hero-guincho-manaus-960.webp" srcset="images/hero-guincho-manaus-960.webp 960w, images/hero-guincho-manaus.webp 1600w" sizes="100vw" width="1600" height="900" alt="Caminhão guincho plataforma da WR Guincho atendendo à noite em Manaus" fetchpriority="high" decoding="async">
   </picture>
   <div class="container hero__in">
     <span class="hero__badge"><i aria-hidden="true"></i> Atendendo agora • 24h</span>

@@ -14,7 +14,7 @@ As imagens do site foram geradas a partir de `fotos-originais/placas-borradas/`,
 Para trocar uma foto, substitua o arquivo em `images/` mantendo o **mesmo nome**, formato **WebP** e a mesma proporção:
 - Serviços: 800×600 (4:3)
 - Galeria: `galeria-wr-guincho-01..11.webp` 900×1200 (3:4, ampliada) e `galeria-wr-guincho-01..11-thumb.webp` 450×600 (miniatura)
-- Topo: `hero-guincho-manaus.webp` 1280×720 e `hero-guincho-manaus-800.webp` 800×450
+- Topo: `hero-guincho-manaus.webp` 1600×900, `hero-guincho-manaus-960.webp` 960×540 e `hero-guincho-manaus-mobile.webp` 960×1080 (celular)
 - Compartilhamento (WhatsApp/Facebook): `og-wr-guincho.jpg` 1200×630
 
 O card de pane seca usa foto do guincho (não há foto específica desse serviço). Se tiver uma, troque o arquivo.
