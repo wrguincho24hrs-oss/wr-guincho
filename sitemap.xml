@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.wrguincho.com.br/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.wrguincho.com.br/images/hero-guincho-manaus.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.wrguincho.com.br/images/guincho-24-horas-manaus.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.wrguincho.com.br/images/guincho-plataforma-manaus.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.wrguincho.com.br/images/guincho-moto-manaus.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.wrguincho.com.br/images/guincho-rodovia-am010-br174-br319.webp</image:loc></image:image>
+  </url>
+</urlset>
