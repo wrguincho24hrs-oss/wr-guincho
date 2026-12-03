@@ -160,12 +160,13 @@ p{margin:0 0 1em}
 .hero{position:relative;color:#fff;background:var(--grafite);overflow:hidden;isolation:isolate}
 .hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,15,17,.82) 0%,rgba(14,15,17,.55) 55%,rgba(14,15,17,.82) 100%)}
-@media (min-width:768px){.hero::after{background:linear-gradient(90deg,rgba(14,15,17,.9) 0%,rgba(14,15,17,.68) 45%,rgba(14,15,17,.12) 100%)}}
+@media (min-width:768px){.hero::after{background:linear-gradient(90deg,rgba(14,15,17,.92) 0%,rgba(14,15,17,.8) 48%,rgba(14,15,17,.15) 100%)}}
 .hero__in{padding:56px 16px 64px}
 .hero__badge{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:var(--vermelho);padding:6px 12px;border-radius:999px;margin-bottom:18px}
 .hero__badge i{width:9px;height:9px;border-radius:50%;background:#fff;animation:pulsar 1.4s infinite}
 @keyframes pulsar{50%{opacity:.25}}
-.hero h1{font-size:clamp(2rem,6.5vw,3.6rem);max-width:820px;margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,6.5vw,3.6rem);max-width:820px;margin-bottom:18px;text-shadow:0 2px 14px rgba(0,0,0,.75)}
+.hero__sub,.hero__lista{text-shadow:0 1px 8px rgba(0,0,0,.8)}
 .hero h1 em{font-style:normal;color:var(--vermelho-claro)}
 .hero__sub{font-size:clamp(1.05rem,2.6vw,1.3rem);max-width:680px;color:#e6e7ea;margin-bottom:28px}
 .hero__ctas{display:flex;flex-direction:column;gap:12px;max-width:660px}.hero__ctas .btn{white-space:nowrap}
@@ -312,7 +313,7 @@ p{margin:0 0 1em}
   <!-- FOTO REAL: images/hero-guincho-manaus.webp (1600x900), images/hero-guincho-manaus-960.webp (960x540) e images/hero-guincho-manaus-mobile.webp (960x1080) -->
   <picture>
     <source media="(max-width: 767px)" srcset="images/hero-guincho-manaus-mobile.webp" width="960" height="1080">
-    <img class="hero__img" src="images/hero-guincho-manaus-960.webp" srcset="images/hero-guincho-manaus-960.webp 960w, images/hero-guincho-manaus.webp 1600w" sizes="100vw" width="1600" height="900" alt="Caminhão guincho plataforma da WR Guincho atendendo à noite em Manaus" fetchpriority="high" decoding="async">
+    <img class="hero__img" src="images/hero-guincho-manaus-960.webp" srcset="images/hero-guincho-manaus-960.webp 960w, images/hero-guincho-manaus.webp 1600w" sizes="100vw" width="1600" height="900" alt="Caminhão guincho plataforma da WR Guincho transportando caminhonete em posto de combustível em Manaus" fetchpriority="high" decoding="async">
   </picture>
   <div class="container hero__in">
     <span class="hero__badge"><i aria-hidden="true"></i> Atendendo agora • 24h</span>
