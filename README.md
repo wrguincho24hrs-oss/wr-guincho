@@ -3,7 +3,7 @@
 Site estático (HTML + CSS + JS inline, sem dependências). Para publicar, basta enviar a pasta inteira para a hospedagem (Vercel, Netlify, Hostinger etc.).
 
 ## Antes de publicar – preencher
-- **Domínio**: troque `https://www.wrguincho.com.br/` pelo domínio real em `index.html`, `sitemap.xml` e `robots.txt`.
+- **Domínio**: o site usa `https://wrguinchomanaus.com.br/` (endereço principal, sitemap, robots e dados para o Google). Se mudar de domínio, troque em `index.html`, `sitemap.xml` e `robots.txt`.
 - **CEP e coordenadas**: no JSON-LD do `index.html`, troque `[PREENCHER CEP]`, `[PREENCHER LATITUDE]` e `[PREENCHER LONGITUDE]` (pegue no Google Maps: clique com o botão direito no local → copie as coordenadas). Use números, sem aspas, ex.: `"latitude": -3.0, "longitude": -60.0`.
 
 ## Fotos
