@@ -4,7 +4,8 @@ Site estático (HTML + CSS + JS inline, sem dependências). Para publicar, basta
 
 ## Antes de publicar – preencher
 - **Domínio**: o site usa `https://wrguinchomanaus.com.br/` (endereço principal, sitemap, robots e dados para o Google). Se mudar de domínio, troque em `index.html`, `sitemap.xml` e `robots.txt`.
-- **CEP e coordenadas**: no JSON-LD do `index.html`, troque `[PREENCHER CEP]`, `[PREENCHER LATITUDE]` e `[PREENCHER LONGITUDE]` (pegue no Google Maps: clique com o botão direito no local → copie as coordenadas). Use números, sem aspas, ex.: `"latitude": -3.0, "longitude": -60.0`.
+- **CEP**: 69097-305, já no JSON-LD (`postalCode`).
+- **Coordenadas (opcional)**: para adicionar, inclua no JSON-LD do `index.html`, após `address`, um bloco `"geo": {"@type": "GeoCoordinates", "latitude": -3.0, "longitude": -60.0}` com os números do Google Maps (botão direito no local → copiar coordenadas).
 
 ## Fotos
 As fotos reais estão em `fotos-originais/` (originais em JPG) e as versões otimizadas em WebP em `images/`.
